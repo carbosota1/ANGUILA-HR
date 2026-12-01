@@ -1,9 +1,9 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2026-12-01 18:22:30
-Target: 2026-12-01 7PM
-Signal key: 2026-12-01|Anguilla|7PM
+Generated RD: 2026-12-01 19:22:27
+Target: 2026-12-01 8PM
+Signal key: 2026-12-01|Anguilla|8PM
 Edge: EDGE MODERADO
-Top3: 28, 19, 29
-Top12: 28, 19, 29, 16, 79, 52, 81, 03, 62, 85, 61, 47
-best_score=0.698678 | lift=2.293285 | mi=0.000538 | chi2=12.361505
-rows_used=8568 | support=2285 | active_edges=6
+Top3: 23, 04, 91
+Top12: 23, 04, 91, 82, 67, 24, 47, 45, 07, 50, 89, 62
+best_score=0.656369 | lift=2.077501 | mi=0.000486 | chi2=10.720446
+rows_used=8569 | support=2268 | active_edges=6
