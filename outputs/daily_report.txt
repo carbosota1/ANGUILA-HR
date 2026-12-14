@@ -1,5 +1,5 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2026-12-13 22:22:36
+Generated RD: 2026-12-14 07:25:16
 Target: 2026-12-14 8AM
 Signal key: 2026-12-14|Anguilla|8AM
 Edge: NO JUGAR
