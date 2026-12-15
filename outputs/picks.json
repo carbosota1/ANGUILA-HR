@@ -1,7 +1,7 @@
 {
-  "target_fecha": "2026-12-14",
-  "target_hora": "10PM",
-  "target_datetime": "2026-12-14 22:00:00",
+  "target_fecha": "2026-12-15",
+  "target_hora": "8AM",
+  "target_datetime": "2026-12-15 08:00:00",
   "top3": [
     "06",
     "73",
@@ -272,9 +272,9 @@
       "support": 2344
     }
   ],
-  "signal_key": "2026-12-14|Anguilla|10PM",
-  "fingerprint": "2618cce6350c03e8ed185c59c1d5c52a",
-  "generated_rd": "2026-12-14 21:23:02",
+  "signal_key": "2026-12-15|Anguilla|8AM",
+  "fingerprint": "6914140c99117ac39a2d7cef279c749b",
+  "generated_rd": "2026-12-14 22:22:39",
   "workflow": {
     "notify_enabled": true,
     "notify_dedupe": true,
