@@ -1,16 +1,16 @@
 {
-  "last_signal_key": "2026-12-17|Anguilla|1PM",
-  "last_fingerprint": "d6e7f208777b06b563130317338e9718",
-  "last_target_hora": "2026-12-17|Anguilla|1PM",
-  "last_sent_at_rd": "2026-12-17 12:22:45",
-  "last_run_at_rd": "2026-12-17 12:22:45",
-  "last_target_dt": "2026-12-17 13:00:00-04:00",
+  "last_signal_key": "2026-12-17|Anguilla|2PM",
+  "last_fingerprint": "7b737d4711e0f329c89a05ebff463a3f",
+  "last_target_hora": "2026-12-17|Anguilla|2PM",
+  "last_sent_at_rd": "2026-12-17 13:25:43",
+  "last_run_at_rd": "2026-12-17 13:25:43",
+  "last_target_dt": "2026-12-17 14:00:00-04:00",
   "last_edge_label": "NO JUGAR",
   "last_top3": [
-    "90",
-    "20",
-    "62"
+    "28",
+    "60",
+    "42"
   ],
   "last_status": "OK",
-  "ok_draws": 8802
+  "ok_draws": 8803
 }
