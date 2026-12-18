@@ -3,14 +3,14 @@
   "last_fingerprint": "4dd9e2660d6c7f354e162363d9819be7",
   "last_target_hora": "2026-12-18|Anguilla|1PM",
   "last_sent_at_rd": "2026-12-18 12:25:49",
-  "last_run_at_rd": "2026-12-18 12:25:49",
-  "last_target_dt": "2026-12-18 13:00:00-04:00",
-  "last_edge_label": "NO JUGAR",
+  "last_run_at_rd": "2026-12-18 13:24:44",
+  "last_target_dt": "2026-12-18 14:00:00-04:00",
+  "last_edge_label": "EDGE MODERADO",
   "last_top3": [
-    "81",
-    "76",
-    "56"
+    "62",
+    "58",
+    "55"
   ],
   "last_status": "OK",
-  "ok_draws": 8817
+  "ok_draws": 8818
 }
