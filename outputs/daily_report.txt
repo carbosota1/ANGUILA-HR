@@ -1,10 +1,10 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2026-12-22 19:22:50
-Target: 2026-12-22 8PM
-Signal key: 2026-12-22|Anguilla|8PM
+Generated RD: 2026-12-22 20:22:00
+Target: 2026-12-22 9PM
+Signal key: 2026-12-22|Anguilla|9PM
 Edge: NO JUGAR
-Top3: 17, 48, 69
-Top12: 17, 48, 69, 28, 74, 23, 70, 61, 83, 42, 96, 25
-best_score=0.61903 | lift=2.135737 | mi=0.000442 | chi2=10.243823
-rows_used=8884 | support=2304 | active_edges=5
+Top3: 45, 56, 09
+Top12: 45, 56, 09, 72, 81, 65, 00, 75, 90, 58, 17, 48
+best_score=0.56028 | lift=1.821443 | mi=0.000252 | chi2=5.501559
+rows_used=8885 | support=2327 | active_edges=7
 NO JUGAR ESTE PICK
