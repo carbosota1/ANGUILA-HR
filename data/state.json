@@ -1,10 +1,10 @@
 {
-  "last_signal_key": "2026-12-25|Anguilla|7PM",
-  "last_fingerprint": "904bb0ab0928614b7371dadbf4a9c242",
-  "last_target_hora": "2026-12-25|Anguilla|7PM",
-  "last_sent_at_rd": "2026-12-25 18:22:03",
-  "last_run_at_rd": "2026-12-25 18:22:03",
-  "last_target_dt": "2026-12-25 19:00:00-04:00",
+  "last_signal_key": "2026-12-25|Anguilla|8PM",
+  "last_fingerprint": "ce40a06109bdd10bf1dc1a99e651fafe",
+  "last_target_hora": "2026-12-25|Anguilla|8PM",
+  "last_sent_at_rd": "2026-12-25 19:22:08",
+  "last_run_at_rd": "2026-12-25 19:22:08",
+  "last_target_dt": "2026-12-25 20:00:00-04:00",
   "last_edge_label": "EDGE REAL",
   "last_top3": [
     "14",
