@@ -1,7 +1,7 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2026-12-25 09:21:57
-Target: 2026-12-25 10AM
-Signal key: 2026-12-25|Anguilla|10AM
+Generated RD: 2026-12-25 10:21:51
+Target: 2026-12-25 11AM
+Signal key: 2026-12-25|Anguilla|11AM
 Edge: EDGE REAL
 Risk: Riesgo: alta densidad de edges
 Top3: 14, 73, 96
