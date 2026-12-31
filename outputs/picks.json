@@ -274,7 +274,7 @@
   ],
   "signal_key": "2026-12-31|Anguilla|8AM",
   "fingerprint": "85724af6c4d049f33575f1c53a2a7105",
-  "generated_rd": "2026-12-30 22:23:08",
+  "generated_rd": "2026-12-31 07:22:09",
   "workflow": {
     "notify_enabled": true,
     "notify_dedupe": true,
