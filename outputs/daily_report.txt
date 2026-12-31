@@ -1,10 +1,10 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2026-12-31 11:22:15
-Target: 2026-12-31 12PM
-Signal key: 2026-12-31|Anguilla|12PM
+Generated RD: 2026-12-31 12:22:16
+Target: 2026-12-31 1PM
+Signal key: 2026-12-31|Anguilla|1PM
 Edge: EDGE REAL
 Risk: Riesgo: alta densidad de edges
-Top3: 90, 54, 56
-Top12: 90, 54, 56, 38, 19, 83, 36, 76, 12, 57, 47, 22
-best_score=0.713323 | lift=2.334127 | mi=0.000565 | chi2=13.726481
-rows_used=8996 | support=2401 | active_edges=7
+Top3: 20, 62, 72
+Top12: 20, 62, 72, 63, 45, 43, 79, 19, 67, 89, 48, 49
+best_score=0.726142 | lift=2.260079 | mi=0.00056 | chi2=13.422896
+rows_used=8997 | support=2404 | active_edges=7
