@@ -1,7 +1,7 @@
 ANGUILLA CHI/MI ENGINE
-Generated RD: 2027-01-01 13:23:06
-Target: 2027-01-01 2PM
-Signal key: 2027-01-01|Anguilla|2PM
+Generated RD: 2027-01-01 14:22:39
+Target: 2027-01-01 3PM
+Signal key: 2027-01-01|Anguilla|3PM
 Edge: NO JUGAR
 Top3: 15, 26, 90
 Top12: 15, 26, 90, 28, 97, 09, 57, 29, 41, 38, 84, 92
