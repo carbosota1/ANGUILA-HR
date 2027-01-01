@@ -1,7 +1,7 @@
 {
   "target_fecha": "2027-01-01",
-  "target_hora": "12PM",
-  "target_datetime": "2027-01-01 12:00:00",
+  "target_hora": "1PM",
+  "target_datetime": "2027-01-01 13:00:00",
   "top3": [
     "15",
     "26",
@@ -272,9 +272,9 @@
       "support": 2490
     }
   ],
-  "signal_key": "2027-01-01|Anguilla|12PM",
-  "fingerprint": "49fb793afc91322d55ccc01df7405913",
-  "generated_rd": "2027-01-01 11:22:26",
+  "signal_key": "2027-01-01|Anguilla|1PM",
+  "fingerprint": "3a62322310bc0eb0a311e00e6c7dd001",
+  "generated_rd": "2027-01-01 12:22:41",
   "workflow": {
     "notify_enabled": true,
     "notify_dedupe": true,
