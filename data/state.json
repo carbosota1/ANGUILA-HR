@@ -1,10 +1,10 @@
 {
-  "last_signal_key": "2027-01-01|Anguilla|1PM",
-  "last_fingerprint": "3a62322310bc0eb0a311e00e6c7dd001",
-  "last_target_hora": "2027-01-01|Anguilla|1PM",
-  "last_sent_at_rd": "2027-01-01 12:22:41",
-  "last_run_at_rd": "2027-01-01 12:22:41",
-  "last_target_dt": "2027-01-01 13:00:00-04:00",
+  "last_signal_key": "2027-01-01|Anguilla|2PM",
+  "last_fingerprint": "592707b65fbbd9ff792043ec28c66e3a",
+  "last_target_hora": "2027-01-01|Anguilla|2PM",
+  "last_sent_at_rd": "2027-01-01 13:23:06",
+  "last_run_at_rd": "2027-01-01 13:23:06",
+  "last_target_dt": "2027-01-01 14:00:00-04:00",
   "last_edge_label": "NO JUGAR",
   "last_top3": [
     "15",
